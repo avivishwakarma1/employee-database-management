@@ -73,31 +73,6 @@ java -cp "lib/mysql-connector-java.jar:src" EmployeeDatabaseApp
 3. Use "Run Java" extension
 4. Execute `EmployeeDatabaseApp.java`
 
-## 📸 Application Screenshots
-
-### 1. Adding New Employee
-<img width="1028" height="527" alt="Screenshot 2025-08-14 194724" src="https://github.com/user-attachments/assets/9724f19d-7ab1-4d4a-998a-b88296b65c63" />
-*Screenshot demonstrating the add employee functionality*
-
-### 2. Viewing All Employees
-<img width="1021" height="414" alt="Screenshot 2025-08-14 194907" src="https://github.com/user-attachments/assets/d12411bf-787f-4058-b265-e05887844eaf" />
-*Screenshot showing all employees in tabular format*
-
-### 3. Search Employee by ID
-<img width="1017" height="524" alt="Screenshot 2025-08-14 194834" src="https://github.com/user-attachments/assets/d16d464c-79ff-48f8-bfe4-efd5516d8cc1" />
-*Screenshot of searching and displaying specific employee*
-
-### 4. Update Employee Details
-<img width="1260" height="594" alt="Screenshot 2025-08-14 194848" src="https://github.com/user-attachments/assets/334bc4b8-baa8-4738-820e-f87f8dc2584c" />
-*Screenshot showing the update employee process*
-
-### 5. Delete Employee
-<img width="1155" height="739" alt="Screenshot 2025-08-14 194927" src="https://github.com/user-attachments/assets/4a167dcf-f9f5-43fc-9ec8-af62d391c658" />
-*Screenshot demonstrating employee deletion with confirmation*
-
-### 6. Database Table View
-<img width="1916" height="1058" alt="Screenshot 2025-08-14 194941" src="https://github.com/user-attachments/assets/4ba392ac-1cc8-4492-a9cc-1f7f34b91471" />
-*Screenshot of MySQL database showing the employees table*
 
 ## 🏆 Learning Outcomes
 
